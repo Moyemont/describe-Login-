@@ -1,0 +1,12 @@
+{
+  "name": "cypress-simple-project",
+  "version": "1.0.0",
+  "description": "Projeto simples de automação de testes web com Cypress",
+  "scripts": {
+    "test": "cypress run",
+    "cypress:open": "cypress open"
+  },
+  "devDependencies": {
+    "cypress": "^13.0.0"
+  }
+}
